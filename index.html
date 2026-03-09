@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education Path | The Engineering Blueprint</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cyber-black: #020617;
+      --cyber-navy: #0f172a;
+      --cyber-primary: #d946ef; /* Fuchsia */
+      --cyber-secondary: #06b6d4; /* Cyan */
+      --cyber-accent: #8b5cf6; /* Violet */
+    }
+    
+    body { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      background-color: var(--cyber-black);
+      color: #f8fafc;
+    }
+
+    .mesh-gradient {
+      background-color: #020617;
+      background-image: 
+        radial-gradient(at 0% 0%, hsla(270,100%,20%,0.3) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, hsla(180,100%,20%,0.2) 0, transparent 50%), 
+        radial-gradient(at 50% 100%, hsla(300,100%,20%,0.2) 0, transparent 50%);
+    }
+
+    .glass { 
+      background: rgba(15, 23, 42, 0.6); 
+      backdrop-filter: blur(24px); 
+      border: 1px solid rgba(255, 255, 255, 0.08); 
+    }
+
+    .cyber-card {
+      background: rgba(30, 41, 59, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease;
+    }
+    .cyber-card:hover {
+      border-color: var(--cyber-primary);
+      box-shadow: 0 0 30px rgba(217, 70, 239, 0.1);
+      transform: translateY(-2px);
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 20px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--cyber-primary); }
+
+    .font-mono { font-family: 'JetBrains Mono', monospace !important; }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.5; filter: blur(10px); }
+      50% { opacity: 0.8; filter: blur(15px); }
+    }
+    .glow-effect { animation: pulse-glow 4s infinite ease-in-out; }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "framer-motion": "https://esm.sh/framer-motion@^11.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="mesh-gradient min-h-screen overflow-x-hidden selection:bg-fuchsia-500 selection:text-white">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
